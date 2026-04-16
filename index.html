@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+
+
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>TRADUTOR INTELIGENTE</title>
+</head>
+
+<body>
+    <div class="caixa-maior">
+
+        <textarea class="input-texto"></textarea>
+
+        <div class="controle">
+            <select class="idioma">
+                <option value="en">Inglês</option>
+                <option value="es">Espanhol</option>
+                <option value="fr">Francês</option>
+                <option value="de">Alemão</option>
+                <option value="it">Italiano</option>
+                <option value="ja">Japonês</option>
+            </select>
+
+            <button onclick="ouvirvoz()">
+                <img src="img/microfone.svg">
+            </button>
+
+            <button onclick="traduzir()">
+               <img src="img/traduzir.svg">
+            </button>
+        </div>
+
+
+        <div class="resultado">
+            <h3 class="titulo-tradução">TRADUÇÃO</h3>
+            <p class="trdução">a tradução aparecerá aqui...</p>
+        </div>
+
+    </div>
+
+</body>
+
+<script src="scripts.js">
+
+</script>
+
+</html>
